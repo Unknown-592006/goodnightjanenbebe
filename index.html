@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Goodnight, My Love ✨</title>
+  <title>Goodnight • Unsaid Thoughts &amp; Trust</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -18,22 +18,21 @@
     body {
       font-family: 'Quicksand', sans-serif;
       min-height: 100dvh;
-      overflow: hidden;
+      overflow-x: hidden;
       background:
-        radial-gradient(circle at 78% 18%, rgba(253, 224, 71, 0.22) 0%, transparent 28%),
-        radial-gradient(circle at 25% 28%, rgba(168, 85, 247, 0.28) 0%, transparent 45%),
-        radial-gradient(circle at 75% 75%, rgba(236, 72, 153, 0.22) 0%, transparent 50%),
-        linear-gradient(180deg, #070919 0%, #121638 52%, #1e1640 100%);
+        radial-gradient(circle at 80% 16%, rgba(254, 240, 138, 0.22) 0%, transparent 28%),
+        radial-gradient(circle at 22% 28%, rgba(244, 114, 182, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 75% 78%, rgba(168, 85, 247, 0.24) 0%, transparent 50%),
+        linear-gradient(180deg, #090b1e 0%, #16153b 52%, #241744 100%);
       color: #f8f5ff;
       position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: 24px 18px 30px;
+      padding: 24px 18px 34px;
     }
 
-    /* Ambient Stars & Fireflies Layer */
     .sky-layer {
       position: fixed;
       inset: 0;
@@ -46,7 +45,7 @@
       border-radius: 50%;
       background: #ffffff;
       box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
-      animation: twinkle var(--twinkleDur, 3s) ease-in-out infinite;
+      animation: twinkle var(--twinkleDur, 3.2s) ease-in-out infinite;
     }
 
     @keyframes twinkle {
@@ -61,7 +60,7 @@
       border-radius: 50%;
       background: radial-gradient(circle, #ffffff 0%, #fef08a 50%, #facc15 85%, transparent 100%);
       box-shadow: 0 0 12px #fde047, 0 0 22px #facc15;
-      animation: floatFirefly var(--flyDur, 8s) ease-in-out infinite;
+      animation: floatFirefly var(--flyDur, 8.5s) ease-in-out infinite;
     }
 
     @keyframes floatFirefly {
@@ -69,24 +68,21 @@
       50% { transform: translate(var(--dx, 45px), var(--dy, -55px)) scale(1.3); opacity: 1; }
     }
 
-    /* Glowing Crescent Moon */
     .moon-wrap {
       position: fixed;
-      top: 34px;
-      right: 26px;
-      z-index: 3;
+      top: 28px;
+      right: 22px;
+      z-index: 2;
       pointer-events: none;
       animation: moonFloat 5s ease-in-out infinite;
     }
 
     .moon {
-      width: 68px;
-      height: 68px;
+      width: 62px;
+      height: 62px;
       border-radius: 50%;
       background: radial-gradient(circle at 32% 32%, #fffbeb 0%, #fef08a 55%, #facc15 100%);
-      box-shadow:
-        0 0 28px rgba(254, 240, 138, 0.65),
-        0 0 65px rgba(250, 204, 21, 0.35);
+      box-shadow: 0 0 26px rgba(254, 240, 138, 0.6), 0 0 60px rgba(250, 204, 21, 0.3);
     }
 
     @keyframes moonFloat {
@@ -94,13 +90,12 @@
       50% { transform: translateY(-6px); }
     }
 
-    /* Top Header */
     .top-header {
       position: relative;
       z-index: 10;
       text-align: center;
-      margin-top: 8px;
-      max-width: 440px;
+      max-width: 460px;
+      margin-top: 6px;
     }
 
     .clock-pill {
@@ -120,88 +115,74 @@
 
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: clamp(1.55rem, 5.2vw, 2.2rem);
+      font-size: clamp(1.5rem, 5vw, 2.15rem);
       color: #fff1f8;
-      text-shadow: 0 2px 16px rgba(244, 114, 182, 0.55);
-      letter-spacing: 0.6px;
+      text-shadow: 0 2px 16px rgba(244, 114, 182, 0.5);
     }
 
     .sub-caption {
       font-size: 0.9rem;
-      color: #cbd5e1;
+      color: #e2e8f0;
       margin-top: 6px;
       font-weight: 600;
     }
 
-    /* Center Interactive Stage */
     .center-stage {
       position: relative;
       z-index: 10;
       width: 100%;
-      max-width: 440px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
+      max-width: 460px;
+      margin: 18px 0;
     }
 
-    .wish-box {
-      width: 100%;
-      background: rgba(24, 20, 52, 0.72);
-      border: 1px solid rgba(244, 114, 182, 0.35);
+    .reflection-card {
+      background: rgba(24, 19, 52, 0.78);
+      border: 1px solid rgba(244, 114, 182, 0.38);
       backdrop-filter: blur(12px);
-      border-radius: 22px;
-      padding: 16px 18px;
-      text-align: center;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+      border-radius: 24px;
+      padding: 18px 18px 20px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
     }
 
-    .wish-label {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #f9a8d4;
-      font-weight: 700;
-      margin-bottom: 6px;
+    .topic-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-bottom: 14px;
     }
 
-    .wish-text {
-      font-size: 0.98rem;
-      line-height: 1.6;
-      color: #f8fafc;
-      font-weight: 600;
-      min-height: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .star-buttons {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      margin-top: 12px;
-      flex-wrap: wrap;
-    }
-
-    .star-chip {
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(254, 240, 138, 0.4);
-      color: #fef9c3;
+    .topic-btn {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #cbd5e1;
       font-family: 'Fredoka', sans-serif;
-      font-size: 0.84rem;
-      padding: 7px 14px;
-      border-radius: 999px;
+      font-size: 0.78rem;
+      padding: 8px 6px;
+      border-radius: 14px;
       cursor: pointer;
-      transition: transform 0.18s ease, background 0.18s ease;
+      transition: all 0.2s ease;
     }
 
-    .star-chip:hover {
-      transform: translateY(-2px);
-      background: rgba(254, 240, 138, 0.18);
+    .topic-btn.active {
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.35), rgba(139, 92, 246, 0.35));
+      border-color: #f472b6;
+      color: #ffffff;
     }
 
-    /* Bottom Action Controls */
+    .reflection-heading {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.05rem;
+      color: #fbcfe8;
+      margin-bottom: 8px;
+    }
+
+    .reflection-text {
+      font-size: 0.95rem;
+      line-height: 1.72;
+      color: #f8fafc;
+      font-weight: 500;
+    }
+
     .bottom-controls {
       position: relative;
       z-index: 12;
@@ -210,30 +191,25 @@
       flex-wrap: wrap;
       justify-content: center;
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
     }
 
     .primary-btn {
       font-family: 'Fredoka', sans-serif;
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 600;
       color: #ffffff;
       background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
       border: 2px solid rgba(255, 255, 255, 0.75);
       border-radius: 999px;
-      padding: 12px 24px;
+      padding: 12px 22px;
       cursor: pointer;
-      box-shadow: 0 10px 24px rgba(236, 72, 153, 0.4);
-      transition: transform 0.2s ease;
-    }
-
-    .primary-btn:active {
-      transform: scale(0.95);
+      box-shadow: 0 10px 24px rgba(236, 72, 153, 0.38);
     }
 
     .secondary-btn {
       font-family: 'Fredoka', sans-serif;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: #f8fafc;
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.22);
@@ -243,22 +219,22 @@
       cursor: pointer;
     }
 
-    /* Goodnight Letter Modal */
+    /* Full Goodnight Letter Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 50;
-      background: rgba(5, 7, 20, 0.78);
+      background: rgba(5, 7, 20, 0.82);
       backdrop-filter: blur(8px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 18px;
+      padding: 16px;
     }
 
     .modal-backdrop.open {
       display: flex;
-      animation: fadeIn 0.3s ease;
+      animation: fadeIn 0.28s ease;
     }
 
     @keyframes fadeIn {
@@ -268,15 +244,14 @@
 
     .letter-card {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
+      max-height: 88dvh;
+      overflow-y: auto;
       background: linear-gradient(180deg, #1b1738 0%, #271b47 100%);
       border: 2px solid rgba(244, 114, 182, 0.55);
       border-radius: 26px;
-      padding: 24px 22px;
-      box-shadow:
-        0 0 35px rgba(236, 72, 153, 0.3),
-        0 22px 48px rgba(0, 0, 0, 0.55);
-      text-align: left;
+      padding: 22px 20px;
+      box-shadow: 0 0 35px rgba(236, 72, 153, 0.28), 0 22px 48px rgba(0, 0, 0, 0.55);
     }
 
     .letter-badge {
@@ -285,24 +260,24 @@
       border: 1px solid rgba(254, 240, 138, 0.45);
       color: #fef08a;
       font-family: 'Fredoka', sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .letter-heading {
       font-family: 'Cinzel', serif;
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       color: #fbcfe8;
       margin-bottom: 10px;
     }
 
     .letter-body {
-      font-size: 0.98rem;
-      line-height: 1.75;
+      font-size: 0.96rem;
+      line-height: 1.78;
       color: #f1f5f9;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       white-space: pre-line;
     }
 
@@ -310,7 +285,7 @@
       font-family: 'Fredoka', sans-serif;
       font-size: 0.95rem;
       color: #f9a8d4;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .customize-bar {
@@ -343,18 +318,17 @@
       cursor: pointer;
     }
 
-    /* Floating Heart Burst on Tap */
     .tap-heart {
       position: fixed;
       pointer-events: none;
       z-index: 40;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       animation: heartRise 1.2s ease-out forwards;
     }
 
     @keyframes heartRise {
       0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
-      100% { opacity: 0; transform: translate(-50%, -140px) scale(1.35); }
+      100% { opacity: 0; transform: translate(-50%, -135px) scale(1.35); }
     }
   </style>
 </head>
@@ -367,4 +341,209 @@
   </div>
 
   <header class="top-header">
-    <div class="clock-pill">🌙 <span id="liveClock">
+    <div class="clock-pill">🌙 <span id="liveClock">12:00 AM</span> • Goodnight</div>
+    <h1 class="main-title" id="recipientTitle">Goodnight, My Love</h1>
+    <p class="sub-caption">Mga bagay na hindi laging nasasabi, pero laging nararamdaman 🤍</p>
+  </header>
+
+  <main class="center-stage">
+    <div class="reflection-card">
+      <div class="topic-tabs">
+        <button type="button" class="topic-btn active" data-topic="unsaid">💭 Unsaid</button>
+        <button type="button" class="topic-btn" data-topic="growing">🌱 Getting to Know</button>
+        <button type="button" class="topic-btn" data-topic="trust">🤍 Trust</button>
+      </div>
+      <div class="reflection-heading" id="reflectionHeading">Unsaid Thoughts</div>
+      <p class="reflection-text" id="reflectionText">
+        May mga gabing mas tahimik ang isip, at doon lumalabas ang mga bagay na hindi agad nasasabi—mga lambing, pangamba, at pasasalamat na minsan ay itinago lang para hindi makadagdag sa pagod mo. Pero sa totoo lang, mahalaga ka sa akin sa mga sandaling hindi man tayo nakakapag-usap nang mahaba.
+      </p>
+    </div>
+  </main>
+
+  <div class="bottom-controls">
+    <button type="button" class="primary-btn" id="openLetterBtn">💌 Read Full Goodnight Letter</button>
+    <button type="button" class="secondary-btn" id="lullabyBtn">🎵 Lullaby</button>
+  </div>
+
+  <!-- Full Goodnight Letter Modal -->
+  <div class="modal-backdrop" id="letterModal">
+    <div class="letter-card">
+      <span class="letter-badge">🌙 Goodnight Note</span>
+      <h2 class="letter-heading" id="letterGreeting">Goodnight, My Love</h2>
+      <p class="letter-body" id="letterBody">Goodnight. Bago ka pumikit ngayong gabi, gusto ko lang ibahagi ang mga bagay na minsan ay hindi ko nasasabi nang direkta.
+
+Maayo na gabi o aga man na sorry sa mga bagay na naiisip mo sakon sorry kon napapa confused ko ikaw, gratefull ako kay ada ka para mag intindi sakon ready ayuson tanan ka swerte ko kay ikaw pa mismo nag open sani na diskusyon salamat nen, an mga bagay na dli ko nababasa o nababatian dati ikaw ready mo ipakita sakon ina uu na sad ako sa una pero san nagka linawan kita panatag na an loob ko kay dahil saimo salamat tani irog kita sani perme na dli lang perme masadya kag open up sa kada usad salamat kay bisan urhi ka nag abot sakon masadya ako kay napaka understanding mo halas tanan ada na saimo maganda na understanding pa hahaha salamat salamt i love you and good night or good morning. </p>
+      <div class="letter-sign">With warmth and trust, 💖</div>
+
+      <div class="customize-bar">
+        <input type="text" class="name-input" id="customNameInput" placeholder="Ilagay ang pangalan niya..." />
+        <button type="button" class="secondary-btn" id="applyNameBtn" style="padding: 9px 14px;">Set</button>
+      </div>
+
+      <button type="button" class="close-btn" id="closeLetterBtn">Close &amp; Rest Well</button>
+    </div>
+  </div>
+
+  <script>
+    const TOPICS = {
+      unsaid: {
+        heading: '💭 Unsaid Thoughts',
+        text: 'May mga gabing mas tahimik ang isip, at doon lumalabas ang mga bagay na hindi agad nasasabi—mga lambing, pangamba, at pasasalamat na minsan ay itinago lang para hindi makadagdag sa pagod mo. Pero sa totoo lang, mahalaga ka sa akin kahit sa mga tahimik na sandali.'
+      },
+      growing: {
+        heading: '🌱 Mga Bagay na Kailangang Ayusin Habang Nagkakakilala',
+        text: 'Habang nagkakakilala tayo nang mas malalim, unti-unti nating nakikita ang mga ugali, trigger, at pagkakaiba natin. Hindi kailangang perpekto agad—ang mahalaga ay marunong tayong mag-usap nang mahinahon, magpatawad, at ayusin ang dapat ayusin imbes na magtanim ng sama ng loob.'
+      },
+      trust: {
+        heading: '🤍 Tiwala sa Bawat Isa',
+        text: 'Ang tiwala ay parang ilaw sa dilim—hindi laging malakas sa simula, pero kapag inaalagaan at pinapahalagahan, nagbibigay ng kapanatagan. Nagtitiwala ako sa puso mo at sa kakayahan nating harapin ang mga bagay nang magkasama nang walang pagdududa.'
+      }
+    };
+
+    const skyLayer = document.getElementById('skyLayer');
+    const reflectionHeading = document.getElementById('reflectionHeading');
+    const reflectionText = document.getElementById('reflectionText');
+    const letterModal = document.getElementById('letterModal');
+    const openLetterBtn = document.getElementById('openLetterBtn');
+    const closeLetterBtn = document.getElementById('closeLetterBtn');
+    const lullabyBtn = document.getElementById('lullabyBtn');
+    const recipientTitle = document.getElementById('recipientTitle');
+    const letterGreeting = document.getElementById('letterGreeting');
+    const customNameInput = document.getElementById('customNameInput');
+    const applyNameBtn = document.getElementById('applyNameBtn');
+
+    for (let i = 0; i < 60; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      const size = 1.5 + Math.random() * 2.6;
+      star.style.width = `${size}px`;
+      star.style.height = `${size}px`;
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 85}%`;
+      star.style.setProperty('--twinkleDur', `${2.4 + Math.random() * 3.4}s`);
+      star.style.animationDelay = `${Math.random() * 3}s`;
+      skyLayer.appendChild(star);
+    }
+
+    for (let i = 0; i < 16; i++) {
+      const fly = document.createElement('div');
+      fly.className = 'firefly';
+      fly.style.left = `${8 + Math.random() * 84}%`;
+      fly.style.top = `${20 + Math.random() * 70}%`;
+      fly.style.setProperty('--dx', `${(Math.random() - 0.5) * 90}px`);
+      fly.style.setProperty('--dy', `${(Math.random() - 0.5) * 85}px`);
+      fly.style.setProperty('--flyDur', `${6 + Math.random() * 5}s`);
+      fly.style.animationDelay = `${Math.random() * 4}s`;
+      skyLayer.appendChild(fly);
+    }
+
+    function updateClock() {
+      const now = new Date();
+      document.getElementById('liveClock').textContent = now.toLocaleTimeString([], {
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+    updateClock();
+    setInterval(updateClock, 15000);
+
+    document.querySelectorAll('.topic-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        document.querySelectorAll('.topic-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const key = btn.dataset.topic;
+        if (TOPICS[key]) {
+          reflectionHeading.textContent = TOPICS[key].heading;
+          reflectionText.textContent = TOPICS[key].text;
+        }
+        spawnHeart(e.clientX, e.clientY);
+      });
+    });
+
+    function spawnHeart(x, y) {
+      const glyphs = ['🤍', '✨', '🌙', '💖'];
+      const heart = document.createElement('div');
+      heart.className = 'tap-heart';
+      heart.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+      heart.style.left = `${x}px`;
+      heart.style.top = `${y}px`;
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 1200);
+    }
+
+    document.body.addEventListener('click', (e) => {
+      if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') {
+        spawnHeart(e.clientX, e.clientY);
+      }
+    });
+
+    openLetterBtn.addEventListener('click', () => letterModal.classList.add('open'));
+    closeLetterBtn.addEventListener('click', () => letterModal.classList.remove('open'));
+
+    const savedName = localStorage.getItem('goodnight_trust_name');
+    if (savedName) {
+      recipientTitle.textContent = `Goodnight, ${savedName}`;
+      letterGreeting.textContent = `Goodnight, ${savedName}`;
+    }
+
+    applyNameBtn.addEventListener('click', () => {
+      const val = customNameInput.value.trim();
+      if (!val) return;
+      localStorage.setItem('goodnight_trust_name', val);
+      recipientTitle.textContent = `Goodnight, ${val}`;
+      letterGreeting.textContent = `Goodnight, ${val}`;
+      customNameInput.value = '';
+    });
+
+    let audioCtx = null;
+    let lullabyTimer = null;
+    let isPlaying = false;
+    const melodyNotes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 698.46, 523.25, 659.25, 783.99, 1046.5];
+    let noteIndex = 0;
+
+    function playNote(freq) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.055, audioCtx.currentTime + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.35);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 1.4);
+    }
+
+    lullabyBtn.addEventListener('click', () => {
+      if (isPlaying) {
+        clearInterval(lullabyTimer);
+        lullabyTimer = null;
+        isPlaying = false;
+        lullabyBtn.textContent = '🎵 Lullaby';
+        return;
+      }
+
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      isPlaying = true;
+      lullabyBtn.textContent = '⏸ Pause';
+      playNote(melodyNotes[noteIndex % melodyNotes.length]);
+      noteIndex++;
+
+      lullabyTimer = setInterval(() => {
+        playNote(melodyNotes[noteIndex % melodyNotes.length]);
+        noteIndex++;
+      }, 950);
+    });
+  </script>
+</body>
+</html>
